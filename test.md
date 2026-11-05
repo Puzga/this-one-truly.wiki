@@ -1,3 +1,3 @@
 hello, ill test if / works here
 
-GOTO [test sector test](test/test)
+GOTO [test sector one](test/1)
