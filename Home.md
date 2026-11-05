@@ -5,4 +5,7 @@ Here we will explain the purpose of life!
 `print('since to-day!')`
 
 go to [DICT](dict)
+
 go to [CONT](cont)
+
+go to [TEST](test)
